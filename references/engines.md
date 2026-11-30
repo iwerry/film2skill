@@ -1,0 +1,8 @@
+# Engine selection and cost protocol
+
+1. Inspect real host and local capabilities: integrated image/video/audio generation, permitted MCP schemas, Python, Node, FFmpeg/ffprobe, Chromium/Playwright, NLE, GPU, network and spending limits. No guessed provider names/availability.
+2. For each shot, choose the cheapest sufficient asset method: source footage/reuse → original SVG/Canvas/FFmpeg → available free or already-entitled generation → paid provider only after explicit consent. Use proxies and draft quality first, then selectively upscale/replace hero scenes and final full-quality render.
+3. Use `ffmpeg` for simple text/shapes/images/video/audio with x/y keyframes. Prefer procedural HTML only for rich SVG, Canvas, shader, 3D or complex choreography that cannot be represented by the baseline. Never silently ignore an unsupported property.
+4. HTML file sources must explicitly implement `window.film2skillRenderAt(seconds)` and be trusted; no hidden network calls. Keep its audio in separate layers. Browser capture requires optional Playwright + Chromium: do not install automatically.
+5. Log per-shot: chosen engine/model, capability evidence, prompt/seed, source URL, license, generated asset, cost estimate, actual usage if known, date, and QA. Keep model-produced clips as replaceable video layers with editable overlays instead of claiming their internal pixels can be edited.
+6. Every draft requires source editable project, proxy preview, ffprobe QA, human review, SHA approval, high-quality render and final QA. If tool is unavailable, provide an executable alternative and record limitation.

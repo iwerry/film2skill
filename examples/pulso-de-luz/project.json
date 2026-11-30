@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.1.0",
+  "title": "Pulso de Luz",
+  "canvas": {
+    "width": 360,
+    "height": 640,
+    "fps": 24,
+    "background": "#11192e"
+  },
+  "duration": 3,
+  "layers": [
+    {
+      "id": "orange",
+      "kind": "shape",
+      "start": 0,
+      "duration": 3,
+      "x": 0.12,
+      "y": 0.62,
+      "w": 0.27,
+      "h": 0.025,
+      "color": "#ffbc58",
+      "keyframes": [
+        {
+          "time": 1.25,
+          "x": 0.55,
+          "y": 0.5,
+          "easing": "ease-in-out"
+        },
+        {
+          "time": 2.8,
+          "x": 0.12,
+          "y": 0.4,
+          "easing": "ease-out"
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "kind": "text",
+      "start": 0,
+      "duration": 3,
+      "x": 0.1,
+      "y": 0.23,
+      "text": "PULSO DE LUZ",
+      "fontSize": 27,
+      "color": "#fff6e9"
+    }
+  ],
+  "metadata": {
+    "purpose": "Vertical motion design example",
+    "engine": "ffmpeg"
+  }
+}

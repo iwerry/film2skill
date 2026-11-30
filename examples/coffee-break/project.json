@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.1.0",
+  "title": "Coffee Break",
+  "canvas": {
+    "width": 640,
+    "height": 360,
+    "fps": 24,
+    "background": "#101827"
+  },
+  "duration": 3,
+  "layers": [
+    {
+      "id": "chocolate",
+      "kind": "shape",
+      "start": 0,
+      "duration": 3,
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "color": "#3b261e"
+    },
+    {
+      "id": "highlight",
+      "kind": "shape",
+      "start": 0,
+      "duration": 3,
+      "x": 0.05,
+      "y": 0.78,
+      "w": 0.65,
+      "h": 0.015,
+      "color": "#e9b778",
+      "keyframes": [
+        {
+          "time": 2,
+          "x": 0.25,
+          "easing": "ease-in-out"
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "kind": "text",
+      "start": 0,
+      "duration": 3,
+      "x": 0.1,
+      "y": 0.25,
+      "text": "COFFEE BREAK",
+      "fontSize": 41,
+      "color": "#fff2de"
+    },
+    {
+      "id": "subtitle",
+      "kind": "text",
+      "start": 0.6,
+      "duration": 2.4,
+      "x": 0.11,
+      "y": 0.5,
+      "text": "TAKE A MOMENT",
+      "fontSize": 20,
+      "color": "#e9b778"
+    }
+  ],
+  "metadata": {
+    "purpose": "Horizontal editorial example",
+    "engine": "ffmpeg"
+  }
+}
